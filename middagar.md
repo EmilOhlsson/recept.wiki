@@ -1,4 +1,4 @@
-## Linsgryta m. halloumi
+### Linsgryta m. halloumi
 * 4 sötpotatis
 * 4 pkt passerade tomater
 * 4 paket kokosgrädde
@@ -13,7 +13,7 @@
 - Häll på kokosgrädde, buljong, tärnad sötpotatis och linser.
 - Tilsätt stekt halloumi
 
-## Söndagsgryta (6p)
+### Söndagsgryta (6p)
 * 9 hg fläskfilé
 * 2 stora eller 4 små starkar korvar typ kabanosser
 * 1 burk syltlök 195 g

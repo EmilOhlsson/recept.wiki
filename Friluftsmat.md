@@ -38,9 +38,15 @@ Efter ca 4 h har du nu en fantastiskt god måltid som är lagom varm. Häll i n�
 
 Koka upp vatten, lägg tepåsar och låt dra. Tillsätt mjölk och honung och värm till lagom temperatur. Häll på termos och ta med
 
-## Kryddig äppeldryck
+## Kryddig äppeldryck (4 koppar)
 * 8 dl äppeljuice
 * 1 kanelstång
 * 1 bit ingefära
 
 Värm ingredienser. Häll på termos, behåll kanelstång och ingefäran i termosen för starkare smak
+
+## Misosoppa med renkött (4 koppar)
+* 4 pkt misosoppa
+* 8 dl vatten
+* 50 g torkat renkött
+Koka upp vatten, blanda ner miso-pulver. Tillsätt kött vid servering

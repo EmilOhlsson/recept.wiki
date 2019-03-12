@@ -1,20 +1,20 @@
-### chiligurka
+## chiligurka
 * 1-2-3 lag
 * två gurkor
 * en chilli
 * en liten rödlök
 * en halv liten morot
-#### Kryddning
+### Kryddning
 * senapsfrön
 * lagerblad
 
-### majonnäs
+## majonnäs
 * 2 äggulor
 * 1 msk vitvinsvinäger
 * 1 msk citronkoncentrat
 * 2 1/2 dl solrosolja
 
-#### Kryddning
+### Kryddning
 * 2 tsk salt
 * 1 tsk peppar
 * 1 tsk persilja

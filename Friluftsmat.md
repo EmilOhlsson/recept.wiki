@@ -1,4 +1,4 @@
-### Gröna linser med grönsaker och cashewnötter
+## Gröna linser med grönsaker och cashewnötter
 
 Gröna linser med perfekt tuggmotstånd i fantastisk symbios med grönsaker och cashewnötter. Rätten passar alla, både veganer, vegetarianer och allätare. Förslagsvis tillreds denna rätt vid frukost för att vara ätklar till lunch. Då slipper du ta fram köket och kan bara sätta dig till ro och njuta av rasten. Är det dåligt väder så har du en snabb men ändå mättande lunch som du kan äta på stående fot för att snabbt komma vidare till kvällens läger.Inlämnat av Jonathan Askesjö.
 
@@ -29,11 +29,18 @@ Laga maten ute
 Efter ca 4 h har du nu en fantastiskt god måltid som är lagom varm. Häll i nötterna och ät. Det går att vänta ett par timmar till också om du inte hittar den perfekta lunchplatsen.
 
 
-## Drycker
-### Chai (4 koppar)
+# Drycker
+## Chai (4 koppar)
 - 2 tepåsar svart chai
 - 4dl vatten
 - 4dl mjölk
 - 1 msk honung
 
 Koka upp vatten, lägg tepåsar och låt dra. Tillsätt mjölk och honung och värm till lagom temperatur. Häll på termos och ta med
+
+## Kryddig äppeldryck
+* 8 dl äppeljuice
+* 1 kanelstång
+* 1 bit ingefära
+
+Värm ingredienser. Häll på termos, behåll kanelstång och ingefäran i termosen för starkare smak

@@ -20,4 +20,11 @@
 * 1 tsk persilja
 * 1 tsk rökt paprika
 
-Blir ca en liten burk. Kanske väl syrlig och lite lös. Kanske skulle vara mer olja, och lite mindre citron. Lagom att dubbla.
+Blir ca en liten burk. Kanske väl syrlig och lite lös. Kanske skulle vara mer olja, och lite mindre citron. Lagom att dubbla receptet.
+
+## mjöd
+* 1 del honung
+* 4 delar vatten
+* Smaksättning med citron och granskott
+
+Helt otestat, bara en idé.

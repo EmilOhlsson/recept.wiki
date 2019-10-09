@@ -18,7 +18,7 @@ Blanda torra ingredienser. Tillsätt blöta ingredienser. Knåda. Jäs ca 40 min
 typ fyra talrikstora pizzor
 - 25 g jäst
 - 3dl vatten
-- 480g vetemjöl
+- 480g vetemjöl special
 
 - 1 tsk strösocker
 - 1-2 tsk salt

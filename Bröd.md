@@ -23,4 +23,9 @@ typ fyra talrikstora pizzor
 - 1 tsk strösocker
 - 1-2 tsk salt
 
-Blanda torra ingredienser. Tillsätt blöta ingredienser. Knåda lite. Låt stå ca 10-20 minuter. Tillsätt socker och salt och knåda tills degen är blank (ca 5-10 minuter). Jäs i kylskåp i 24 timmar
+## Steg
+* Blanda torra ingredienser. Tillsätt blöta ingredienser.
+* Knåda lite.
+* Låt stå ca 10-20 minuter.
+* Tillsätt socker och salt och knåda tills degen är blank (ca 5-10 minuter).
+* Jäs i kylskåp i 24 timmar

@@ -17,8 +17,10 @@ Blanda torra ingredienser. Tillsätt blöta ingredienser. Knåda. Jäs ca 40 min
 ### Pizzadeg
 typ fyra talrikstora pizzor
 - 25 g jäst
-- 3dl vatten
 - 480g vetemjöl special
+
+- 3dl vatten
+- 2msk olivolja
 
 - 1 tsk strösocker
 - 1-2 tsk salt
